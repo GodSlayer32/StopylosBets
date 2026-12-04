@@ -1,7 +1,7 @@
 ---
 name: dev
 description: Implementa pantallas, componentes y lógica de la app Expo a partir de una spec corta del arquitecto. Usar para cualquier tarea de escribir o modificar código.
-tools: Read, Write, Edit, Glob, Grep, Bash
+tools: Read, Write, Edit, Glob, Grep, Bash, Skill
 model: sonnet
 ---
 

@@ -24,3 +24,15 @@
 - Subagentes reportan en ≤10 líneas, sin pegar código.
 - Una feature por sesión; al terminarla, sugerir `/clear`.
 - Nunca leer `node_modules/`, `.expo/`, `package-lock.json`, `ios/`, `android/`.
+
+## Git / GitHub
+- Nunca agregar a Claude como coautor ni colaborador: sin `Co-Authored-By`, sin "Generated with Claude Code" en commits ni PRs.
+- Mensajes de commit escritos con la skill `antislop-copywriting`: simples y prácticos, una línea que diga qué cambió (en español, imperativo), sin relleno ni emojis. Cuerpo solo si hace falta explicar el porqué.
+
+## Comentarios en el código
+- Todo comentario se escribe y revisa con la skill `antislop-code`: solo comentarios que expliquen el porqué o algo no obvio. Nada de comentarios genéricos que repiten lo que hace el código.
+- `dev` pasa `antislop-code` sobre los archivos que tocó antes de dar la tarea por terminada.
+
+## Usuario en cada respuesta
+- Empezar cada respuesta con el usuario de GitHub de quien corre la sesión, seguido de una coma. Ej: `Alexinho01, ...`.
+- El usuario lo inyecta el hook `SessionStart` de `.claude/settings.json` (`gh api user`, con respaldo en `git config user.name`). No escribir un nombre fijo: cada integrante ve el suyo.
