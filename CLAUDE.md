@@ -36,3 +36,8 @@
 ## Usuario en cada respuesta
 - Empezar cada respuesta con el usuario de GitHub de quien corre la sesión, seguido de una coma. Ej: `Alexinho01, ...`.
 - El usuario lo inyecta el hook `SessionStart` de `.claude/settings.json` (`gh api user`, con respaldo en `git config user.name`). No escribir un nombre fijo: cada integrante ve el suyo.
+
+## Código mínimo (skill `ponytail`)
+- `dev` usa la skill `ponytail` (nivel `full`) en toda tarea de código: el cambio más chico que resuelve la tarea completa, reusando lo que ya existe en el repo y sin agregar dependencias por pocas líneas.
+- Nunca recorta validación, manejo de errores, accesibilidad ni los estados vacío/cargando/error que pide este archivo.
+- Al reportar, `dev` dice en una línea qué dejó afuera o no revisó.

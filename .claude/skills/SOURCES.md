@@ -19,3 +19,4 @@ Skills de terceros copiadas sin modificar (salvo quitar tests) para guiar a Clau
 - `web-design-guidelines`, `react-best-practices` y las de AccessLint están pensadas para web. Úsense como criterios (WCAG, contraste, jerarquía); sus reglas de DOM/CSS/Next.js no aplican directo.
 - Las skills de AccessLint esperan un servidor MCP de AccessLint que no está instalado; sus partes automáticas no funcionarán, pero la metodología WCAG sí sirve.
 - Siempre respetar `CLAUDE.md`: todo lo visual sale de `src/constants/theme.ts`.
+- ponytail: https://github.com/DietrichGebert/ponytail (MIT), copia de `skills/ponytail/SKILL.md`.
